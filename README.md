@@ -1,4 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Luka
+
+🎓 Computer Science & Engineering student at FCSE - Skopje  
+💻 Interested in software development and practical problem-solving  
+🌍 International Work & Travel experience (Germany)
+
+## 🛠 Tech Stack
+- Java
+- Git & GitHub
+- Multithreading
+- SQL / Databases
+- HTML, CSS, JavaScript
+
+## 📌 Current Focus
+- Improving Java and backend fundamentals
+- Building small practical projects
+- Looking for internships / student opportunities
 
 <!--
 **LukaDermendziev/LukaDermendziev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
